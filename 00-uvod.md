@@ -43,7 +43,7 @@ Novelizačné články II až V sa komentujú stručnejšie: vysvetľuje sa ich 
 
 ## Kľúčové inštitúty
 
-- **Stratégia prevencie kriminality** – základný programový dokument schvaľovaný vládou; jej priority sú záväzným hľadiskom pri schvaľovaní projektov a dotácií (§ 5 ods. 1 písm. b), § 5 ods. 3 písm. d), § 6 ods. 2).
+- **Stratégia prevencie kriminality** – základný programový dokument schvaľovaný vládou; na jej priority sa predovšetkým prihliada pri schvaľovaní projektov a dotácií (§ 5 ods. 1 písm. b), § 5 ods. 3 písm. d), § 6 ods. 2).
 - **Rada vlády Slovenskej republiky pre prevenciu kriminality** – formálne poradný orgán vlády s reálnou rozhodovacou právomocou pri schvaľovaní projektov a dotácií (§ 5 ods. 2 a 3).
 - **Dve dotačné línie** – línia rady (schvaľuje rada, žiadosť prijíma, zmluvu uzatvára a dotáciu poskytuje okresný úrad v sídle kraja) a rezortná línia (všetko vykonáva príslušné ministerstvo) (§ 10, § 12, § 13).
 - **Zmluvný model bez správneho poriadku** – na dotáciu nie je právny nárok, o jej poskytnutí sa nerozhoduje v správnom konaní a vzťah sa spravuje písomnou zmluvou (§ 11 ods. 5, § 13, § 15 ods. 1).
